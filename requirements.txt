@@ -1,0 +1,18 @@
+# Core AI & Vision
+deepface
+opencv-python
+
+# Deep Learning Backend (Required for ArcFace/DeepFace)
+tensorflow
+tf-keras
+
+# Mathematical Operations
+numpy
+pandas
+
+# Optional Detectors (We discussed these)
+mtcnn
+retina-face
+
+# Visualization (For the charts/graphs code)
+matplotlib

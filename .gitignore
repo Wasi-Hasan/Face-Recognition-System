@@ -1,0 +1,13 @@
+# 1. System Files (Too big, not needed)
+venv/
+__pycache__/
+
+# 2. Privacy & Data (Never upload these)
+employees/
+*.pkl
+*.jpg
+*.png
+
+# 3. Optional: IDE settings
+.vscode/
+.idea/
